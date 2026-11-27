@@ -84,6 +84,8 @@ More Reels (weekly report, week 46, 13 November 2026): image posts reached 0 to 
 
 Normal week after launch (weekly report, week 47, 20 November 2026): image posts reached 2 to 4 views each for the third week in a row, while the best Reel reached 193 on Facebook. When the launch phase ends, the normal week is 3 image posts plus 4 Reels instead of 5 plus 2. This applies to everything planned from now on. Check it again in the next reports.
 
+Four Reels before the desk (weekly report, week 48, 27 November 2026): week 48 had 1 Reel and week 49 so far has 1, even though image posts reached 0 to 4 views each for the fourth week in a row and the best piece was again a Reel (the phone-team Reel, 86 views on Facebook). No week goes on the desk with fewer than 4 Reels. When there is no time for AI scenes, turn an image post into a Kinetic text Reel instead of keeping it as an image post.
+
 ### Launch phase (31 October to 22 November 2026)
 
 Mike's decision, 31 October 2026: post almost every day for the first three weeks so the channels have content quickly. Aim for 10 to 12 pieces a week in total, then return to the normal mix above.
