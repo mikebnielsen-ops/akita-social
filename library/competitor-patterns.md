@@ -1,50 +1,58 @@
 # Competitor patterns
 
-Updated 1 November 2026 from Metricool competitor data (Instagram, Facebook, YouTube). Posts from early September to 30 October 2026. Read together with `library/competitors.md`. PLAYBOOK.md wins over everything here.
+Updated 1 December 2026 from Metricool competitor data (Instagram, Facebook, YouTube). Main period: 1 to 30 November 2026, compared with each competitor's own posts from 2 September to 31 October 2026. Read together with `library/competitors.md`. PLAYBOOK.md wins over everything here.
 
 Use this file for hook and format ideas only. Never reuse a competitor's wording, visuals or material.
 
 ## The big picture
 
-- Engagement is tiny across the board. The best competitor post in the period got 44 likes and 4 comments (a RepCard Reel; RepCard has about 4,200 Instagram followers). Treat everything below as direction, not proof.
-- Every tracked competitor talks to US roofing and home-service teams. Nobody talks to Nordic or UK field marketing, door-to-door, retail promotion or telemarketing companies. That audience is open.
-- SalesScreen, Plecto and Pointagram posted almost nothing on these channels in the period. Beest is on LinkedIn only and is not tracked.
+- Engagement is still tiny. The best post that fits the PLAYBOOK got 23 likes. Treat everything below as direction, not proof.
+- Every tracked competitor still talks to US roofing and home-service teams. Nobody talks to Nordic or UK field marketing, charity fundraising, door-to-door or telemarketing companies. That audience is still open.
+- Plecto, SalesScreen, Salesdock, Pointagram and Evergiving posted almost nothing on Instagram, Facebook or YouTube in November (SalesScreen: one YouTube video). Their activity is on LinkedIn, which Metricool doesn't track.
+- Changes since last month:
+  - RepCard moved most of its Instagram Reels from short teaching videos ("6 objections in 60 seconds") to clips from its rep podcast. Most clips got 0 to 12 likes; its teaching Reels in October got 25 to 44.
+  - Knockio slowed from about 10 Facebook posts a month to 5, and its response fell to 1 to 4 reactions and almost no shares (it averaged 3 reactions and 1.4 shares per post in September and October).
+  - Spinify posts several times a week (Facebook and YouTube Shorts) with short lines for sales leaders, and argues that not every goal needs a competition or a public leaderboard. Its Facebook posts all got 0 reactions, and its Shorts 0 to 7 likes (13 for one).
+  - SalesRabbit and SPOTIO both run a survey for a "field sales report" with a prize draw. Neither got any response.
 
 ## What got the most response
 
-| Competitor | Post | Format | Response |
-| --- | --- | --- | --- |
-| RepCard | "6 Objections In 60 Seconds" | Reel | 44 likes, 4 comments |
-| RepCard | "My Story" (founder origin) | Reel | 33 likes, 4 comments |
-| RepCard | "10 Questions Every Salesman Should Memorize" | Reel | 33 likes |
-| RepCard | "2 Types Of Salesmen" | Reel | 27 likes |
-| RepCard | "I started my company about 7 years ago" | Reel | 25 likes, 3 comments |
-| SPOTIO | Live from a trade show booth | Image post | 24 likes, 2 comments |
-| Knockio | "Five apps to run a field sales business? This owner chose one." (customer review video) | Facebook video | 6 reactions, 6 shares |
-| Knockio | "The real horror story? A hot lead nobody followed up on." (pain list) | Facebook post | 4 reactions, 3 shares |
+November, ranked against each competitor's own usual level. Left out: RepCard's podcast clips (its top Reel, 43 likes, was one), holiday greetings, trade shows and events.
+
+| Competitor | Post | Format | Response | Against its usual |
+| --- | --- | --- | --- | --- |
+| RepCard | "POV: you just had your best week and still don't know what you made" (pay shown in the app, with Sequifi) | Instagram post | 12 likes, 3 comments | Its other posts: 1 to 4 likes, 0 comments |
+| RepCard | "The Best D2D Sales Advice" | Reel | 23 likes | About its teaching-Reel level from October |
+| SPOTIO | Partnership announcement with ServiceTitan | Reel | 21 likes, 2 comments | Its other Reels: 4 to 10 likes |
+| SPOTIO | Its own staff canvassing door to door for a food bank, using the app with a live leaderboard | Reel and Facebook post | 10 likes, 4 comments (IG); 6 reactions (FB) | Most comments SPOTIO got all month |
+| Knockio | "Your crew clocks out. The paperwork follows you home." | Facebook post | 3 reactions | Knockio's best pain post this month, still below its usual |
 
 ## Patterns worth using, adapted to AKITA
 
-1. **Number plus a time box.** "6 objections in 60 seconds", "7 years of leading sales teams in 60 seconds". It promises a fast payoff. For AKITA, aim it at owners and leaders and build it on real AKITA features, never invented statistics.
-2. **"Two kinds of ..." contrast.** A simple split the buyer recognises in themselves. For example, the manager who knows today's sales at 4 pm against the one who finds out on Monday.
-3. **Founder story with a time span.** RepCard's second-best format. Mike has a stronger version: 20 years running field marketing teams. Use only details Mike has supplied in writing. If none are on file, skip it.
-4. **Teaching beats pitching.** On the same account in the same month, RepCard's teaching Reels got 25 to 44 likes and its product-pitch Reels ("Comment DEMO") got 3 to 9. This matches the PLAYBOOK: problem first, AKITA as the fix near the end.
-5. **A scene told in numbers.** Knockio: "300 doors. 4 hours. 2 real conversations." It's the same style as our approved "It's 4 pm." hook. Engagement was low on Facebook, so test it rather than rely on it.
-6. **Pain list plus "which one sounds familiar?"** Knockio's list of everyday gaps drew comments and shares above its usual level. It works as a carousel or a short image post.
+1. **POV of the buyer's own moment, then the fix.** New this month. RepCard's "best week, still don't know what you made" was its only post with comments. It names a feeling the reader has had, in one line, and the fix follows at once. For AKITA, use moments a field team really has (the leader at 4 pm, the rep who doesn't know where they stand) and only features AKITA has.
+2. **Teaching beats pitching.** Still holds. In November RepCard's "Comment TAP" product Reel got 2 likes and SPOTIO's DASH AI feature list got 4, while its one teaching Reel ("The Best D2D Sales Advice") got 23. Problem first, AKITA as the fix near the end.
+3. **"Two kinds of ..." contrast.** Not seen this month, so no new proof either way. Keep it as a test.
+4. **Number plus a time box.** RepCard stopped making these, so there is no new data. It worked in October. Keep it, built on one real AKITA feature, never invented statistics.
+5. **Founder story with a time span.** No new data. Mike's 20 years running field marketing is the angle. Use only details Mike has supplied in writing.
+6. **A scene told in numbers.** No new data. Close to our approved "It's 4 pm." hook. Test rather than rely on it.
+
+Dropped this month: **pain list plus "which one sounds familiar?"** Knockio, the one competitor using it, got its weakest month. One competitor is thin evidence, so it isn't ruled out. It just has nothing behind it right now.
 
 ## What not to copy
 
-- Trade-show and booth posts. Most of SalesRabbit's and SPOTIO's feed is this, and it means nothing to Nordic buyers.
-- Feature dumps with checkmark lists and jargon such as "AI-powered Next Best Action recommendations".
-- "Comment DEMO" product Reels as the main format.
+- Trade-show, booth and event posts (SalesRabbit's and SPOTIO's feeds are still mostly this).
+- Feature dumps with checkmark lists and jargon.
+- "Comment DEMO/TAP" product Reels as the main format.
 - Rep-mindset and podcast clips (RepCard's Rookie on Fire). Mike has ruled out rep-life content.
+- Prize-draw surveys and promo stunts (SalesRabbit's Turducken, Switch giveaway). No response, and the PLAYBOOK rules out offers for now.
+- Staff charity days (SPOTIO). It drew comments, but we can't show real teams, and AI people must never be presented as real.
 
 ## Watch out: our main message is crowded
 
-The PLAYBOOK's main message is "One system instead of five". RepCard ("run your field sales team from one platform instead of five"), Knockio ("Five apps to run a field sales business? This owner chose one", "One app. One bill.") and SalesRabbit (Roof Rabbit "in one place") say nearly the same thing. Keep the message, because Mike chose it, but make it impossible to copy: name the specific things AKITA replaces for a field team, in the reader's own words (the Excel sheet, the WhatsApp group, the paper contract, the separate competition app), and only things AKITA really does.
+The PLAYBOOK's main message is "One system instead of five". RepCard ("one platform instead of five"), Knockio ("One app. One monthly bill.") and SalesRabbit ("all in one place") say nearly the same thing. In November Knockio's "how many software subscriptions" post got 1 reaction, one of its lowest. Keep the message, because Mike chose it, but never say it in general terms: name the specific things AKITA replaces for a field team, in the reader's own words (the Excel sheet, the WhatsApp group, the paper contract, the separate dialer, the separate competition app), and only things AKITA really does.
 
 ## Ideas to test next (at most 2 per week)
 
-- A "X in 30 seconds" Reel for owners, built on one AKITA feature.
-- A "Two kinds of ..." image post on a topic from the PLAYBOOK topics bank.
-- A pain-list carousel ending with "Which one sounds familiar?"
+- A POV Reel from the rep's side, aimed at owners: a rep finishes a strong day and has no idea where they stand. Cut to AKITA: their own sales and their place on the leaderboard, live on the phone. Only confirmed features (live sales per rep, leaderboards); no pay or commission claims.
+- A "Two kinds of team leaders at 4 pm" Kinetic text Reel: one waits for the evening calls, one already sees today's numbers in AKITA. Check the 6-week repeat rule against recent live-sales pieces first.
+- A "X in 30 seconds" Reel for owners, built on one AKITA feature (for example how a battle between two reps is set up).
