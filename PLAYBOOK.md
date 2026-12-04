@@ -86,6 +86,8 @@ Normal week after launch (weekly report, week 47, 20 November 2026): image posts
 
 Four Reels before the desk (weekly report, week 48, 27 November 2026): week 48 had 1 Reel and week 49 so far has 1, even though image posts reached 0 to 4 views each for the fourth week in a row and the best piece was again a Reel (the phone-team Reel, 86 views on Facebook). No week goes on the desk with fewer than 4 Reels. When there is no time for AI scenes, turn an image post into a Kinetic text Reel instead of keeping it as an image post.
 
+Weekend Reel (weekly report, week 49, 4 December 2026): since weekend posts stopped with the launch phase, Facebook and Instagram show 0 views on most days (27 November to 3 December: Facebook 12 views, Instagram 15), while the week before, almost all their views came on 20 to 22 November, when weekend posts still ran. From week 51, one of the week's 4 Reels goes out on Saturday at 10:00 on Facebook and Instagram (the other channels keep their weekday slots). It is moved, not added, so production stays at 4 Reels. Small numbers, so check it again in the next reports.
+
 ### Launch phase (31 October to 22 November 2026)
 
 Mike's decision, 31 October 2026: post almost every day for the first three weeks so the channels have content quickly. Aim for 10 to 12 pieces a week in total, then return to the normal mix above.
