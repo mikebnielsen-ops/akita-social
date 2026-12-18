@@ -88,6 +88,8 @@ Four Reels before the desk (weekly report, week 48, 27 November 2026): week 48 h
 
 Weekend Reel (weekly report, week 49, 4 December 2026): since weekend posts stopped with the launch phase, Facebook and Instagram show 0 views on most days (27 November to 3 December: Facebook 12 views, Instagram 15), while the week before, almost all their views came on 20 to 22 November, when weekend posts still ran. From week 51, one of the week's 4 Reels goes out on Saturday at 10:00 on Facebook and Instagram (the other channels keep their weekday slots). It is moved, not added, so production stays at 4 Reels. Small numbers, so check it again in the next reports.
 
+Saturday slot at planning time (weekly report, week 51, 18 December 2026): the Saturday Reel was missed in week 50 and week 51, and week 52 was planned with 3 Reels and no Saturday slot. The run that plans a week puts one Reel on Saturday 10:00 (Facebook and Instagram) before the week goes on the desk. A week that is already planned without it moves its last weekday Reel to Saturday. A week on the desk with fewer than 4 Reels or no Saturday Reel is not complete.
+
 ### Launch phase (31 October to 22 November 2026)
 
 Mike's decision, 31 October 2026: post almost every day for the first three weeks so the channels have content quickly. Aim for 10 to 12 pieces a week in total, then return to the normal mix above.
