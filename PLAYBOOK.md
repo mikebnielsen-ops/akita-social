@@ -90,6 +90,8 @@ Weekend Reel (weekly report, week 49, 4 December 2026): since weekend posts stop
 
 Saturday slot at planning time (weekly report, week 51, 18 December 2026): the Saturday Reel was missed in week 50 and week 51, and week 52 was planned with 3 Reels and no Saturday slot. The run that plans a week puts one Reel on Saturday 10:00 (Facebook and Instagram) before the week goes on the desk. A week that is already planned without it moves its last weekday Reel to Saturday. A week on the desk with fewer than 4 Reels or no Saturday Reel is not complete.
 
+Saturday slot at scheduling time (weekly report, week 52, 25 December 2026): the Saturday Reel was missed for the third week in a row (week 52's last-route Reel went out on Wednesday, nothing on 26 December), and week 53 is planned Monday to Thursday with no Saturday. So the run that puts approved Reels into Metricool also checks the slot: if the week has no Reel on Saturday, it schedules the week's last weekday Reel on Saturday 10:00 on Facebook and Instagram (the other channels keep the weekday slot) and says so in the desk document's `claudeNote`. For week 53 that is the second-product Reel (Thursday 31 December), which goes out Saturday 2 January.
+
 ### Launch phase (31 October to 22 November 2026)
 
 Mike's decision, 31 October 2026: post almost every day for the first three weeks so the channels have content quickly. Aim for 10 to 12 pieces a week in total, then return to the normal mix above.
